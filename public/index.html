@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Campus Gate — Student Admissions Intake &amp; Enrollment Console</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="login" class="login-wrap hidden">
+  <div class="login-card">
+    <div class="crest">CG</div>
+    <h1>Campus Gate</h1>
+    <p class="tagline">Every application, through the right gate.</p>
+    <form id="loginForm">
+      <label>Email<input type="email" id="loginEmail" value="admin@demo.example" required></label>
+      <label>Password<input type="password" id="loginPass" value="admin123" required></label>
+      <button type="submit" class="btn primary wide">Sign in</button>
+      <p class="hint">Demo admin: admin@demo.example / admin123<br>Demo operator: operator@demo.example / operator123</p>
+      <p id="loginError" class="error"></p>
+    </form>
+  </div>
+  <div class="login-side">
+    <h2>Admissions, without the paper chase.</h2>
+    <p>Intake, document verification, merit lists, seat quotas and enrollment yield in one registrar console. Fictional demo data, real reconciliation.</p>
+    <ul>
+      <li>9,600 applications across 8 programs</li>
+      <li>2,400 seats tracked against enrollment</li>
+      <li>Messy spreadsheet import with an honest report</li>
+    </ul>
+  </div>
+</div>
+
+<div id="app" class="shell hidden">
+  <aside class="rail">
+    <div class="brand"><div class="crest small">CG</div><div><strong>Campus Gate</strong><span>Admissions console</span></div></div>
+    <nav id="nav">
+      <button data-view="dashboard" class="active">Dashboard</button>
+      <button data-view="applications">Applications</button>
+      <button data-view="programs">Programs &amp; Seats</button>
+      <button data-view="documents">Document Queue</button>
+      <button data-view="merit">Merit List</button>
+      <button data-view="import">Import &amp; Export</button>
+      <button data-view="audit">Audit Log</button>
+    </nav>
+    <div class="rail-foot">
+      <div id="userBox"></div>
+      <button id="resetBtn" class="btn ghost wide">Reset demo data</button>
+      <button id="logoutBtn" class="btn ghost wide">Sign out</button>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div><h1 id="viewTitle">Dashboard</h1><p id="viewSub">Intake year 2026 · fictional demo workspace</p></div>
+      <button id="newBtn" class="btn primary">+ New application</button>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+
+<div id="modal" class="modal hidden"><div class="modal-card" id="modalCard"></div></div>
+<div id="toast" class="toast hidden"></div>
+<script src="app.js"></script>
+</body>
+</html>

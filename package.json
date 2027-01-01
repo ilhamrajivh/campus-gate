@@ -1,0 +1,1 @@
+{"name":"campusgate","version":"1.0.0","private":true,"license":"MIT","description":"Campus Gate - Student Admissions Intake & Enrollment Console for application data entry, document verification, merit lists and seat quota reconciliation","engines":{"node":">=22.5"},"scripts":{"start":"node src/server.js","test":"node test/test.js"}}
